@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Contact</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+maek7-web
+
+</div>
+
+<ul>
+
+<li>
+<a href="index.html">
+Accueil
+</a>
+</li>
+
+<li>
+<a href="login.html">
+Connexion
+</a>
+</li>
+
+</ul>
+
+</nav>
+
+<section class="contact-section">
+
+<div class="contact-container">
+
+<h1>
+
+Contactez-Nous
+
+</h1>
+
+<p>
+
+Parlez-nous de votre projet.
+
+</p>
+
+<form id="contactForm">
+
+<input
+type="text"
+id="contactName"
+placeholder="Nom"
+required>
+
+<input
+type="email"
+id="contactEmail"
+placeholder="Email"
+required>
+
+<textarea
+id="contactMessage"
+placeholder="Votre message"
+required></textarea>
+
+<button type="submit">
+
+Envoyer
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<script>
+
+const contactForm =
+document.getElementById(
+"contactForm"
+);
+
+contactForm.addEventListener(
+"submit",
+function(e){
+
+e.preventDefault();
+
+const contact = {
+
+name:
+document.getElementById(
+"contactName"
+).value,
+
+email:
+document.getElementById(
+"contactEmail"
+).value,
+
+message:
+document.getElementById(
+"contactMessage"
+).value
+
+};
+
+let contacts =
+JSON.parse(
+localStorage.getItem(
+"contacts"
+)) || [];
+
+contacts.push(contact);
+
+localStorage.setItem(
+"contacts",
+JSON.stringify(contacts)
+);
+
+alert(
+"Message envoyé"
+);
+
+contactForm.reset();
+
+});
+    
+</script>
+
+</body>
+
+</html>

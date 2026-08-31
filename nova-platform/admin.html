@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Admin</title>
+
+<link rel="stylesheet"
+href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="sidebar">
+
+<h2>
+
+Admin Panel
+
+</h2>
+
+<ul>
+
+<li>
+<a href="#">
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="#">
+Clients
+</a>
+</li>
+
+<li>
+<a href="#">
+Projets
+</a>
+</li>
+
+<li>
+<a href="#">
+Messages
+</a>
+</li>
+
+<li>
+<a href="login.html">
+Déconnexion
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<div class="main-content">
+
+<h1>
+
+Administration
+
+</h1>
+
+<div class="admin-form">
+
+<input
+type="text"
+id="projectNameInput"
+placeholder="Nom du projet">
+
+<input
+type="text"
+id="progressInput"
+placeholder="Progression">
+
+<input
+type="text"
+id="timeInput"
+placeholder="Temps restant">
+
+<textarea
+id="messageInput"
+placeholder="Message client"></textarea>
+
+<button onclick="saveProject()">
+
+Sauvegarder Projet
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
